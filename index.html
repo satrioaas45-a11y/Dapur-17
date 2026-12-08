@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dapur 17 — Tekwan Hangat & Es Teller Creamy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="brand-logo">
+        <span class="logo-mark">
+          <img src="assets/images/logo.jpeg" alt="Logo Dapur 17" class="logo-img" />
+        </span>
+        <span class="brand-name" data-brand-name>DAPUR 17</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#products" class="nav-link">Menu</a></li>
+          <li><a href="#about" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#promo" class="nav-link">Sajian Pas</a></li>
+        </ul>
+        <div class="nav-mobile-cta">
+          <a href="#products" class="btn btn-primary btn-full close-menu-trigger">Pesan Sekarang</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-trigger" id="cart-open-btn" aria-label="Buka Keranjang">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+
+        <a href="#products" class="btn btn-primary nav-desktop-cta btn-shine">Pesan Sekarang</a>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge reveal-up">
+            <span class="pulse-dot"></span>
+            KUAH HANGAT & ES TELLER DINGIN SETIAP HARI
+          </div>
+
+          <h1 class="hero-title reveal-up delay-1">
+            Hangatnya Tekwan, <br />
+            <em>Segarnya Es Teller Keju.</em>
+          </h1>
+
+          <p class="hero-description reveal-up delay-2">
+            Dua sajian favorit yang saling melengkapi: semangkuk Tekwan berkuah gurih sedap dan segelas Es Teller creamy bertopping keju parut melimpah. Dibuat segar setiap hari untuk menemani waktu santaimu.
+          </p>
+
+          <div class="hero-buttons reveal-up delay-3">
+            <a href="#products" class="btn btn-primary btn-lg btn-shine">
+              <span>Pesan Sekarang</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#products" class="btn btn-outline btn-lg">Lihat Menu</a>
+          </div>
+
+          <div class="hero-stats reveal-up delay-4">
+            <div class="stat-box">
+              <strong>2 Menu</strong>
+              <span>Fokus Kualitas Rasa</span>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-box">
+              <strong>Fresh</strong>
+              <span>Kuah & Topping Harian</span>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-box">
+              <strong>Fast WA</strong>
+              <span>Pesan Langsung Praktis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Hero dengan Foto Asli Tekwan -->
+        <div class="hero-visual reveal-scale delay-2">
+          <div class="hero-stage">
+            <div class="rotating-stamp" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="120" height="120">
+                <defs>
+                  <path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text fill="#1F4E3D" font-size="10.2" font-weight="700" letter-spacing="2.5">
+                  <textPath href="#circlePath" startOffset="0%">
+                    • GURIH SEGAR • CREMY KEJU •
+                  </textPath>
+                </text>
+              </svg>
+              <span class="stamp-center">✦</span>
+            </div>
+
+            <div class="floating-hero-card">
+              <img
+                src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=85"
+                alt="Tekwan Hangat Kala Rasa"
+                class="hero-img"
+                id="hero-main-img"
+              />
+            </div>
+
+            <div class="glass-float-card float-delay">
+              <div class="float-icon">🥣</div>
+              <div>
+                <strong>Kuah Kaldu Sedap</strong>
+                <p>Sajikan hangat dengan perasan jeruk & sambal</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE STRIP ================= -->
+    <div class="marquee-wrapper" aria-hidden="true">
+      <div class="marquee-track">
+        <span>TEKWAN KUAH GURIH</span>
+        <span class="dot">◆</span>
+        <span>ES TELLER CREAMY KEJU</span>
+        <span class="dot">◆</span>
+        <span>SIAP SANTAP SETIAP HARI</span>
+        <span class="dot">◆</span>
+        <span>PESAN MUDAH VIA WHATSAPP</span>
+        <span class="dot">◆</span>
+        <span>TEKWAN KUAH GURIH</span>
+        <span class="dot">◆</span>
+        <span>ES TELLER CREAMY KEJU</span>
+        <span class="dot">◆</span>
+        <span>SIAP SANTAP SETIAP HARI</span>
+        <span class="dot">◆</span>
+        <span>PESAN MUDAH VIA WHATSAPP</span>
+        <span class="dot">◆</span>
+      </div>
+    </div>
+
+    <!-- ================= PRODUCT SECTION (2 PRODUK UTAMA) ================= -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-header text-center reveal-up">
+          <span class="eyebrow">MENU ANDALAN</span>
+          <h2 class="section-title">Dua Sajian Utama Kami</h2>
+          <p class="section-subtitle">
+            Pilih menu yang ingin kamu nikmati hari ini, masukkan ke keranjang, lalu kirim pesanan langsung ke WhatsApp.
+          </p>
+        </div>
+
+        <div class="products-grid" id="product-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal-up">
+          <div class="about-frame">
+            <img
+              src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85"
+              alt="Dapur dan Penyajian Kala Rasa"
+              loading="lazy"
+            />
+            <div class="about-badge-exp">
+              <strong>2 Menu</strong>
+              <span>Fokus & Konsisten</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-up delay-1">
+          <span class="eyebrow">TENTANG KAMI</span>
+          <h2 class="section-title">Rasa Rumahan yang Dirawat Sepenuh Hati</h2>
+          <p class="about-text">
+            <strong data-brand-name>KALA RASA</strong> hadir dengan konsep sederhana: hanya menyajikan satu menu makanan berkuah dan satu menu minuman manis dingin agar setiap porsinya selalu terjaga rasa, isian, dan kesegarannya.
+          </p>
+
+          <div class="bento-features">
+            <div class="bento-card">
+              <span class="bento-num">01</span>
+              <h4>Isian & Topping Melimpah</h4>
+              <p>Tekwan dengan pentol ikan, jamur, dan pelengkap; Es Teller dengan isian dan parutan keju tebal.</p>
+            </div>
+            <div class="bento-card">
+              <span class="bento-num">02</span>
+              <h4>Dikemas Rapi untuk Dibawa</h4>
+              <p>Wadah aman dan praktis agar kuah tetap terjaga serta minuman tetap dingin saat sampai di tujuan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SAJIAN PAS (PENGGANTI BUNDLING 15%) ================= -->
+    <section class="promo-section" id="promo">
+      <div class="container">
+        <div class="promo-card reveal-scale">
+          <div class="promo-content">
+            <span class="promo-tag">✦ KOMBINASI FAVORIT PELANGGAN</span>
+            <h2 class="promo-title">Gurih Hangat Tekwan, Ditutup Manis Dingin Es Teller</h2>
+            <p class="promo-desc">
+              Paling pas dinikmati bareng keluarga atau teman saat siang terik maupun sore santai—satu mangkuk tekwan hangat dan satu gelas es teller keju dalam satu kali pesan.
+            </p>
+            <button class="btn btn-accent btn-lg btn-shine" id="add-bundle-btn">
+              + Masukkan Tekwan & Es Teller ke Keranjang
+            </button>
+          </div>
+
+          <div class="promo-side-note">
+            <div class="pairing-pill">
+              <span class="pairing-label">PASANGAN KLASIK</span>
+              <strong>1 Tekwan + 1 Es Teller</strong>
+              <p>Siap dikirim sesuai antrean & area antar kamu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="brand-name" data-brand-name>DAPUR 17</span>
+        </a>
+        <p class="footer-tagline">
+          Tekwan hangat dan Es Teller creamy keju untuk menemani hari-harimu.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/asahmid_12?gwpx=MTg4aWR4dXdsbWp0bg==" target="_blank" rel="noopener">Instagram</a>
+          <span>•</span>
+          <a href="#" id="footer-wa-link" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <h4>Jam Operasional</h4>
+        <ul>
+          <li>08.00-16.00 WIB</li>
+          <li></li>
+          <li class="status-online">● Buka Setiap Hari</li>
+        </ul>
+      </div>
+
+      <div class="footer-info">
+        <h4>Lokasi & Kontak</h4>
+        <ul>
+          <li data-store-address>kelas 11 tkj 1 kelompok 2</li>
+          <li>WhatsApp: <span data-store-phone>+62 838-6761-6564</span></li>
+          <li>Email:satrioaas45@gmial.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> <span data-brand-name>KALA RASA</span>. Seluruh Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div class="overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang Belanja">
+    <div class="cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button class="icon-close" id="cart-close-btn" aria-label="Tutup">&times;</button>
+    </div>
+
+    <div class="cart-body" id="cart-items-container"></div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">Rp0</strong>
+      </div>
+      <div class="cart-summary-row total-row">
+        <span>Total Belanja</span>
+        <strong id="cart-total">Rp0</strong>
+      </div>
+      <p class="cart-note">*Ongkos kirim diinformasikan admin saat konfirmasi WhatsApp.</p>
+      <button class="btn btn-primary btn-full btn-lg btn-shine" id="checkout-btn">
+        Lanjut ke Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- ================= CHECKOUT MODAL ================= -->
+  <div class="modal-backdrop" id="checkout-modal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+      <div class="modal-header">
+        <h3 id="checkout-modal-title">Ringkasan Pesanan</h3>
+        <button class="icon-close" id="modal-close-btn" aria-label="Tutup">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="order-summary-box">
+          <h4>Item Dipesan</h4>
+          <ul class="summary-list" id="checkout-summary-list"></ul>
+          <div class="summary-total">
+            <span>Total:</span>
+            <strong id="checkout-total-price">Rp0</strong>
+          </div>
+        </div>
+
+        <form id="whatsapp-checkout-form">
+          <div class="form-group">
+            <label for="customer-name">Nama Lengkap <span class="required">*</span></label>
+            <input type="text" id="customer-name" placeholder="Contoh: Rina Wijaya" required />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-address">Alamat Pengiriman <span class="required">*</span></label>
+            <textarea id="customer-address" rows="3" placeholder="Alamat lengkap dan patokan lokasi..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-note">Catatan (Opsional)</label>
+            <input type="text" id="customer-note" placeholder="Contoh: Sambal dipisah / extra keju" />
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp btn-full btn-lg btn-shine">
+            Pesan melalui WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
